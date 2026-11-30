@@ -14,5 +14,6 @@ Learn English with Lio the lion in about 10 minutes a day. Made for ages 3–6: 
 
 - [Hỗ trợ / Support](support)
 - [Chính sách quyền riêng tư / Privacy Policy](privacy)
+- [Điều khoản sử dụng / Terms of Use](terms)
 
 Liên hệ / Contact: thuytq@gmail.com
