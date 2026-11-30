@@ -4,13 +4,13 @@ title: Lio English - Chính sách quyền riêng tư / Privacy Policy
 
 # Chính sách quyền riêng tư / Privacy Policy — Lio English
 
-Cập nhật lần cuối / Last updated: 2026-11-24
+Cập nhật lần cuối / Last updated: 2026-12-01
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
 ## Tiếng Việt
 
-**Ứng dụng:** Lio English (`com.thuytruong.lioenglish`), ứng dụng học tiếng Anh cho trẻ 3–6 tuổi. **Liên hệ:** thuytq@gmail.com.
+**Ứng dụng:** Lio English: Tiếng Anh Cho Bé (`com.thuytruong.lioenglish`), ứng dụng học tiếng Anh cho trẻ 3–6 tuổi. **Liên hệ:** thuytq@gmail.com.
 
 **Nguyên tắc:** Lio English không có quảng cáo, không yêu cầu bé hay phụ huynh tạo tài khoản, không thu vị trí, không có mạng xã hội, không dùng công cụ phân tích hành vi của bên thứ ba, và chỉ lưu dữ liệu tối thiểu cần thiết để ứng dụng hoạt động.
 
@@ -20,11 +20,12 @@ Cập nhật lần cuối / Last updated: 2026-11-24
 4. **Nội dung do AI tạo sẵn:** giọng đọc, bài hát, nhạc nền, hiệu ứng âm thanh và nhiều hình minh họa được tạo trước bằng công cụ AI và đóng gói sẵn trong ứng dụng. Ứng dụng **không gọi dịch vụ AI** khi chạy và không gửi bất kỳ dữ liệu nào của bé tới dịch vụ AI.
 5. **Quyền hệ thống:** ứng dụng cần kết nối mạng chỉ để xử lý gói đăng ký; không xin quyền vị trí, micro, camera, danh bạ hay ảnh.
 6. **Trẻ em:** ứng dụng dành cho trẻ nhỏ và được thiết kế để không thu thập thông tin cá nhân của trẻ. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Phụ huynh có thể liên hệ thuytq@gmail.com để hỏi hoặc yêu cầu xóa dữ liệu bất cứ lúc nào.
-7. **Thay đổi:** nội dung có thể được cập nhật khi ứng dụng thay đổi; ngày cập nhật gần nhất ghi ở đầu trang. Nếu thay đổi ảnh hưởng đến dữ liệu của bé, chúng tôi sẽ cập nhật trước khi phát hành bản tương ứng.
+7. **Xóa dữ liệu (Lio English: Tiếng Anh Cho Bé):** dữ liệu học tập của bé nằm trên máy của bạn, nên bạn tự xóa được ngay: trong Góc Phụ Huynh chọn xóa hồ sơ của một bé, đặt lại tiến độ hoặc xóa toàn bộ dữ liệu ứng dụng (hoặc gỡ ứng dụng) và dữ liệu sẽ bị xóa khỏi máy, chúng tôi không giữ bản sao nào. Dữ liệu duy nhất ở bên ngoài máy là mã ẩn danh và lịch sử mua gói ở RevenueCat (và hồ sơ giao dịch của Apple/Google do chính họ quản lý). Để yêu cầu xóa dữ liệu này, gửi email tới thuytq@gmail.com, ghi rõ tên ứng dụng và hệ điều hành (iOS/Android); chúng tôi sẽ chuyển yêu cầu tới RevenueCat và phản hồi trong thời gian hợp lý. Có thể phải giữ lại bản ghi giao dịch theo nghĩa vụ kế toán/thuế hoặc để chống gian lận hoàn tiền, và chỉ trong thời gian luật yêu cầu. Việc xóa dữ liệu mua gói không tự hủy gói đăng ký: hãy hủy trong cài đặt tài khoản Apple/Google.
+8. **Thay đổi:** nội dung có thể được cập nhật khi ứng dụng thay đổi; ngày cập nhật gần nhất ghi ở đầu trang. Nếu thay đổi ảnh hưởng đến dữ liệu của bé, chúng tôi sẽ cập nhật trước khi phát hành bản tương ứng.
 
 ## English
 
-**App:** Lio English (`com.thuytruong.lioenglish`), an English-learning app for children aged 3–6. **Contact:** thuytq@gmail.com.
+**App:** Lio English: English for Kids (`com.thuytruong.lioenglish`), an English-learning app for children aged 3–6. **Contact:** thuytq@gmail.com.
 
 **Principles:** Lio English contains no ads, does not require a child or a parent to create an account, does not collect location, has no social features, uses no third-party behavioral analytics, and stores only the minimum data needed for the app to work.
 
@@ -34,4 +35,5 @@ Cập nhật lần cuối / Last updated: 2026-11-24
 4. **Pre-generated AI content:** the voices, songs, background music, sound effects and many illustrations were generated in advance with AI tools and are bundled inside the app. The app **does not call any AI service** while running and never sends a child's data to an AI service.
 5. **Permissions:** the app needs network access only to handle the subscription; it does not request location, microphone, camera, contacts or photos.
 6. **Children:** the app is made for young children and is designed not to collect their personal information. We do not knowingly collect personal information from children. Parents can contact thuytq@gmail.com at any time with questions or to request deletion.
-7. **Changes:** this policy may be updated when the app changes; the last update date is shown at the top. If a change affects a child's data we will update it before releasing the matching version.
+7. **Data deletion (Lio English: English for Kids):** a child's learning data lives on your device, so you can delete it yourself right away: in the Parent Area delete a child's profile, reset progress or delete all app data (or uninstall the app) and the data is removed from the device; we keep no copy. The only data outside the device is the anonymous identifier and purchase history held by RevenueCat (and the transaction records Apple/Google keep themselves). To request deletion of this data, email thuytq@gmail.com with the app name and operating system (iOS/Android); we will forward the request to RevenueCat and respond within a reasonable time. Transaction records may be kept where required for accounting/tax obligations or refund-fraud prevention, and only for as long as the law requires. Deleting purchase data does not cancel a subscription: cancel it in your Apple/Google account settings.
+8. **Changes:** this policy may be updated when the app changes; the last update date is shown at the top. If a change affects a child's data we will update it before releasing the matching version.
